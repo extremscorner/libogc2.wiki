@@ -111,6 +111,7 @@
 * ppc-libspng
 * ppc-libtheora
 * ppc-libtiff
+* ppc-libuchardet
 * ppc-libvorbis
 * ppc-libvorbisidec
 * ppc-libwavpack
