@@ -46,8 +46,8 @@ Swiss converts its internal device names to standardized device names understood
 | Wiikey / Wasp Fusion      | `dvd:/`     |
 | WODE Jukebox              | `wode:/`    |
 
-* If the executable resides within the standard `/apps` scheme, and the directory contains a `data.iso`, `argv[0]` will instead point to the `data.iso`.
-* Alternatively, if the directory contains a `.iso` named the same as the executable, `argv[0]` will instead point to the `.iso`.
+* If the executable resides within the standard `/apps` scheme, and the directory contains a `data.iso` file, `argv[0]` will instead point to the `data.iso`.
+* Alternatively, if the directory contains a `.iso` file named the same as the executable, `argv[0]` will instead point to the `.iso`.
 * If the executable resides within a disc image, `argv[0]` will point to the disc image.
 
 When calling `fatInitDefault()`, libdvm and libfat will change the current working directory to one of the following:
@@ -56,6 +56,8 @@ When calling `fatInitDefault()`, libdvm and libfat will change the current worki
 3. The directory containing `argv[0]`.
 
 In the future, `fatInitDefault()` will also automatically loop mount the disc image given by `argv[0]`.
+
+Additional command-line arguments can be given by using wiiload, or `.cli` and `.dcp` files named the same as the executable.
 
 ## Environment variables
 
