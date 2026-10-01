@@ -1,6 +1,7 @@
 ## Command-line arguments
 
-As of Swiss v0.6r1420, Swiss will pass command-line arguments onto libogc2 applications unconditionally. `argv[0]` points to either the executable name, or a disc image.  
+As of Swiss v0.6r1420, Swiss will pass command-line arguments onto libogc2 applications unconditionally. `argv[0]` points to either the executable name, or a disc image.
+
 Swiss converts its internal device names to standardized device names understood by libdvm and libfat.
 
 ### Supported devices by libogc
@@ -46,7 +47,7 @@ Swiss converts its internal device names to standardized device names understood
 | WODE Jukebox              | `wode:/`    |
 
 * If the executable resides within the standard `/apps` scheme, and the directory contains a `data.iso`, `argv[0]` will instead point to the `data.iso`.
-* In other cases, if the directory contains a `*.iso` named the same as the executable, `argv[0]` will instead point to the `*.iso`.
+* Alternatively, if the directory contains a `*.iso` named the same as the executable, `argv[0]` will instead point to the `*.iso`.
 * If the executable resides within a disc image, `argv[0]` will point to the disc image.
 
 When calling `fatInitDefault`, libdvm and libfat will change the current working directory to one of the following:
