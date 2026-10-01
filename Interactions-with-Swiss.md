@@ -134,7 +134,7 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 
 ## Non-volatile memory
 
-Swiss synchronizes with or stores applicable settings in the battery-backed SRAM. The following functions read these (in)directly:
+Swiss synchronizes with or stores applicable settings in the battery-backed SRAM. The following functions read these directly or indirectly:
 * `CARD_Mount`
 * `CARD_MountAsync`
 * `SYS_GetBootMode`
