@@ -47,16 +47,55 @@ Swiss converts its internal device names to standardized device names understood
 | WODE Jukebox              | `wode:/`    |
 
 * If the executable resides within the standard `/apps` scheme, and the directory contains a `data.iso`, `argv[0]` will instead point to the `data.iso`.
-* Alternatively, if the directory contains a `*.iso` named the same as the executable, `argv[0]` will instead point to the `*.iso`.
+* Alternatively, if the directory contains a `.iso` named the same as the executable, `argv[0]` will instead point to the `.iso`.
 * If the executable resides within a disc image, `argv[0]` will point to the disc image.
 
-When calling `fatInitDefault`, libdvm and libfat will change the current working directory to one of the following:
+When calling `fatInitDefault()`, libdvm and libfat will change the current working directory to one of the following:
 1. The root directory of the first device mounted successfully.
 2. The `PWD` environment variable.
 3. The directory containing `argv[0]`.
 
-In the future, `fatInitDefault` will also automatically loop mount the disc image given by `argv[0]`.
+In the future, `fatInitDefault()` will also automatically loop mount the disc image given by `argv[0]`.
 
 ## Environment variables
 
-As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applications.
+As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applications. The following may appear:
+
+* `AVE`  
+  Audio/video encoder setting from Swiss.
+
+* `CUBEBOOT`  
+  Indicates if loaded by cubeboot or cubiboot.
+
+* `FLIPPYDRIVE`  
+  Indicates presence of FlippyDrive.
+
+* `LANG`  
+  Extended system languages that cannot be represented by `SYS_GetLanguage()`.
+
+* `OLDPWD`  
+  Previous working directory in Swiss.
+
+* `PWD`  
+  Current working directory in Swiss.
+
+* `TZ` (not yet implemented)  
+  Time zone as defined by the POSIX standard.
+
+* `USBGECKO_CHANNEL`  
+  Enable USB Gecko setting from Swiss. Used internally by `SYS_Report()`.
+
+* `USBGECKO_SAFE`  
+  Wait for USB Gecko setting from Swiss. Used internally by `SYS_Report()`.
+
+* `VIDEO_ASPECT_RATIO` (not yet implemented)  
+  Display aspect ratio, typically `4:3` or `16:9`.  
+  Intended to be used by `VIDEO_GetAspectRatio()`.
+
+* `VIDEO_PIXEL_PERFECT`  
+  Set when optimizing for the RetroTINK-4K's HDMI input.  
+  Intended to turn off horizontal and vertical scaling.
+
+* `WIILOAD`  
+  Address of the wiiload client. Can be either `TCP:aaa.bbb.ccc.ddd` for TCP/IP, or `USBGECKO` for USB Gecko.  
+  This can be used to call back to the PC host for additional services.
