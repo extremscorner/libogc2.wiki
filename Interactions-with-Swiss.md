@@ -110,6 +110,8 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 * `AR_GetSize`
 * `CARD_Format`
 * `CARD_FormatAsync`
+* `DVD_GetCurrentDiskID`
+* `GX_Init`
 * `PAD_ControlAllMotors`
 * `PAD_ControlMotor`
 * `PAD_GetSpec`
@@ -137,6 +139,7 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 Swiss synchronizes with or stores applicable settings in the battery-backed SRAM. The following functions read these directly or indirectly:
 * `CARD_Mount`
 * `CARD_MountAsync`
+* `GX_Init`
 * `SYS_GetBootMode`
 * `SYS_GetCoreTemperature`
 * `SYS_GetCounterBias`
