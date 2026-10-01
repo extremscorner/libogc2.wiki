@@ -49,7 +49,7 @@ Swiss converts its internal device names to standardized device names understood
 ***
 
 * If the executable resides within the standard `/apps` scheme, and the directory contains a `data.iso` file, `argv[0]` will instead point to the `data.iso`.
-* Alternatively, if the directory contains a `.iso` file named the same as the executable, `argv[0]` will instead point to the `.iso`.
+* Alternatively, if the directory contains a `.iso` file named the same as the executable, `argv[0]` will instead point to the `.iso` file.
 * If the executable resides within a disc image, `argv[0]` will point to the disc image.
 
 When calling `fatInitDefault()`, libdvm and libfat will change the current working directory to one of the following:
@@ -108,6 +108,8 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
 
 Swiss and libogc2 implement a subset of the globals defined by Nintendo. The following functions may be influenced by these:
 * `AR_GetSize`
+* `CARD_Format`
+* `CARD_FormatAsync`
 * `PAD_ControlAllMotors`
 * `PAD_ControlMotor`
 * `PAD_GetSpec`
@@ -123,6 +125,35 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 * `SYS_GetSimulatedMemSize`
 * `SYS_GetSystemTime`
 * `SYS_Init`
+* `SYS_Report`
+* `SYS_Reportv`
 * `VIDEO_GetCurrentTvMode`
 * `VIDEO_GetPreferredMode`
 * `VIDEO_Init`
+* `_sbrk`
+
+## Non-volatile memory
+
+Swiss synchronizes with or stores applicable settings in the battery-backed SRAM. The following functions read these (in)directly:
+* `CARD_Mount`
+* `CARD_MountAsync`
+* `SYS_GetBootMode`
+* `SYS_GetCoreTemperature`
+* `SYS_GetCounterBias`
+* `SYS_GetDisplayOffsetH`
+* `SYS_GetEuRGB60`
+* `SYS_GetGBSMode`
+* `SYS_GetLanguage`
+* `SYS_GetProgressiveScan`
+* `SYS_GetSoundMode`
+* `SYS_GetTAUCalibration`
+* `SYS_GetVideoMode`
+* `SYS_GetWirelessID`
+* `SYS_Init`
+* `VIDEO_GetAdjustingValues`
+* `VIDEO_GetPreferredMode`
+* `VIDEO_Init`
+* `clock_gettime`
+* `gettime`
+* `gettimeofday`
+* `time`
