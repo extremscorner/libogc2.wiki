@@ -77,7 +77,7 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
   Previous working directory in Swiss.
 
 * `PWD`  
-  Current working directory in Swiss. Used as fallback when `argv[0]` is invalid.
+  Current working directory in Swiss. Used as fallback when `argv[0]` is invalid, as is typically the case when using wiiload.
 
 * `TZ` (not yet implemented)  
   Time zone as defined by the POSIX standard. Used internally by the libc.
@@ -99,3 +99,7 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
 * `WIILOAD`  
   Address of the wiiload client. Can be either `TCP:aaa.bbb.ccc.ddd` for TCP/IP, or `USBGECKO` for USB Gecko.  
   This can be used to call back to the PC host for additional services.
+
+## Dolphin OS globals
+
+Swiss and libogc2 implement a subset of the globals defined by Nintendo.
