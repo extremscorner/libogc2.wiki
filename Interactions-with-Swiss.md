@@ -46,6 +46,8 @@ Swiss converts its internal device names to standardized device names understood
 | Wiikey / Wasp Fusion      | `dvd:/`     |
 | WODE Jukebox              | `wode:/`    |
 
+***
+
 * If the executable resides within the standard `/apps` scheme, and the directory contains a `data.iso` file, `argv[0]` will instead point to the `data.iso`.
 * Alternatively, if the directory contains a `.iso` file named the same as the executable, `argv[0]` will instead point to the `.iso`.
 * If the executable resides within a disc image, `argv[0]` will point to the disc image.
@@ -104,4 +106,23 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
 
 ## Dolphin OS globals
 
-Swiss and libogc2 implement a subset of the globals defined by Nintendo.
+Swiss and libogc2 implement a subset of the globals defined by Nintendo. The following functions may be influenced by these:
+* `AR_GetSize`
+* `PAD_ControlAllMotors`
+* `PAD_ControlMotor`
+* `PAD_GetSpec`
+* `PAD_Init`
+* `PAD_Recalibrate`
+* `SYS_GetArenaHi`
+* `SYS_GetArenaLo`
+* `SYS_GetBusFrequency`
+* `SYS_GetConsoleType`
+* `SYS_GetCoreFrequency`
+* `SYS_GetFontEncoding`
+* `SYS_GetPhysicalMemSize`
+* `SYS_GetSimulatedMemSize`
+* `SYS_GetSystemTime`
+* `SYS_Init`
+* `VIDEO_GetCurrentTvMode`
+* `VIDEO_GetPreferredMode`
+* `VIDEO_Init`
