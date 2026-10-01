@@ -130,7 +130,7 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 * `VIDEO_GetCurrentTvMode`
 * `VIDEO_GetPreferredMode`
 * `VIDEO_Init`
-* `_sbrk`
+* `sbrk`
 
 ## Non-volatile memory
 
@@ -157,3 +157,7 @@ Swiss synchronizes with or stores applicable settings in the battery-backed SRAM
 * `gettime`
 * `gettimeofday`
 * `time`
+
+## Return to loader
+
+libogc2 can pick up Swiss' reload stub. This is done automatically when calling `exit` or returning from `main`.
