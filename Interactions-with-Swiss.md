@@ -29,15 +29,15 @@ Swiss converts its internal device names to standardized device names understood
 
 | Device                    | Device path |
 | ------------------------- | ----------- |
-| DVD                       | `dvd:/`     |
+| DVD *                     | `dvd:/`     |
 | File Service Protocol     | `fsp:/`     |
 | File Transfer Protocol    | `ftp:/`     |
-| FlippyDrive               | `dvd:/`     |
+| FlippyDrive *             | `dvd:/`     |
 | FlippyDrive Flash         | `flash:/`   |
-| IDE-EXI - Slot A          | `carda:/`   |
-| IDE-EXI - Slot B          | `cardb:/`   |
-| KunaiGC                   | `flash:/`   |
-| M.2 Loader                | `ata:/`     |
+| IDE-EXI - Slot A *        | `carda:/`   |
+| IDE-EXI - Slot B *        | `cardb:/`   |
+| KunaiGC *                 | `flash:/`   |
+| M.2 Loader *              | `ata:/`     |
 | Memory Card - Slot A      | `carda:/`   |
 | Memory Card - Slot B      | `cardb:/`   |
 | Qoob Pro                  | `qoob:/`    |
@@ -45,6 +45,8 @@ Swiss converts its internal device names to standardized device names understood
 | USB Gecko - Slot B        | `./`        |
 | Wiikey / Wasp Fusion      | `dvd:/`     |
 | WODE Jukebox              | `wode:/`    |
+
+**\* Support for this device is planned.**
 
 ***
 
@@ -160,6 +162,29 @@ Swiss synchronizes with or stores applicable settings in the battery-backed SRAM
 * `gettime`
 * `gettimeofday`
 * `time`
+
+## Preferred render modes
+
+| Swiss video mode | libogc2 render mode   | libogc render mode                          |
+| ---------------- | --------------------- | ------------------------------------------- |
+| NTSC 480i        | `TVNtsc480IntDf`      | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| NTSC 480sf       | `TVNtsc480IntDf`      | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| NTSC 240p        | `TVNtsc240DsVf`       | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| NTSC 480p        | `TVNtsc480Prog`       | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| PAL 576i         | `TVPal576IntDfScale`  | `TVPal576IntDfScale` or `TVPal576ProgScale` |
+| PAL 576sf        | `TVPal576IntDfScale`  | `TVPal576IntDfScale` or `TVPal576ProgScale` |
+| PAL 288p         | `TVPal288DsVfScale`   | `TVPal576IntDfScale` or `TVPal576ProgScale` |
+| PAL 576p         | `TVPal576ProgScale`   | `TVPal576IntDfScale` or `TVPal576ProgScale` |
+| PAL-M 480i       | `TVMpal480IntDf`      | `TVMpal480IntDf` or `TVMpal480Prog`         |
+| PAL-M 480sf      | `TVMpal480IntDf`      | `TVMpal480IntDf` or `TVMpal480Prog`         |
+| PAL-M 240p       | `TVMpal240DsVf`       | `TVMpal480IntDf` or `TVMpal480Prog`         |
+| NTSC-N 576i      | `TVPal576IntDfScale`  | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| NTSC-N 576sf     | `TVPal576IntDfScale`  | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| NTSC-N 288p      | `TVPal288DsVfScale`   | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| PAL 480i         | `TVEurgb60Hz480IntDf` | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| PAL 480sf        | `TVEurgb60Hz480IntDf` | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| PAL 240p         | `TVEurgb60Hz240DsVf`  | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
+| PAL 480p         | `TVEurgb60Hz480Prog`  | `TVNtsc480IntDf` or `TVNtsc480Prog`         |
 
 ## Return to loader
 
