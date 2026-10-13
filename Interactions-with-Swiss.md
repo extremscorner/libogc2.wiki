@@ -131,6 +131,7 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 * `SYS_Init`
 * `SYS_Report`
 * `SYS_Reportv`
+* `VIDEO_Configure`
 * `VIDEO_GetCurrentTvMode`
 * `VIDEO_GetPreferredMode`
 * `VIDEO_Init`
