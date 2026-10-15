@@ -163,6 +163,7 @@ Swiss synchronizes with or stores applicable settings in the battery-backed SRAM
 * `gettime`
 * `gettimeofday`
 * `time`
+* `timespec_get`
 
 ## Preferred render modes
 
