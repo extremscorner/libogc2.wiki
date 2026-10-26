@@ -85,7 +85,7 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
 * `PWD`  
   Current working directory in Swiss. Used as fallback when `argv[0]` is invalid, as is typically the case when using wiiload.
 
-* `TZ` (not yet implemented)  
+* `TZ`  
   Time zone as defined by the POSIX standard. Used internally by the libc.
 
 * `USBGECKO_CHANNEL`  
