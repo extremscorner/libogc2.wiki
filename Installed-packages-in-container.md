@@ -54,6 +54,7 @@
 * libogc2-libansnd-git
 * libogc2-libdvm-git
 * libogc2-libntfs-git
+* libogc2-libsmb2
 * libogc2-libwiisocket
 * libogc2-opengx
 * libogc2-openobex
