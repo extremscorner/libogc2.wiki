@@ -135,7 +135,11 @@ Swiss and libogc2 implement a subset of the globals defined by Nintendo. The fol
 * `VIDEO_GetCurrentTvMode`
 * `VIDEO_GetPreferredMode`
 * `VIDEO_Init`
+* `clock_gettime`
+* `gettimeofday`
 * `sbrk`
+* `time`
+* `timespec_get`
 
 ## Non-volatile memory
 
