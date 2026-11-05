@@ -85,6 +85,18 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
 * `PWD`  
   Current working directory in Swiss. Used as fallback when `argv[0]` is invalid, as is typically the case when using wiiload.
 
+* `SMB_PASSWORD`  
+  SMB password setting from Swiss.
+
+* `SMB_SERVER`  
+  SMB host IP setting from Swiss.
+
+* `SMB_SHARE`  
+  SMB share setting from Swiss.
+
+* `SMB_USER`  
+  SMB username setting from Swiss.
+
 * `TZ`  
   Time zone as defined by the POSIX standard. Used internally by the libc.
 
