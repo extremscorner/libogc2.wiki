@@ -41,7 +41,7 @@ Swiss converts its internal device names to standardized device names understood
 | Memory Card - Slot A      | `carda:/`   |
 | Memory Card - Slot B      | `cardb:/`   |
 | Qoob Pro                  | `qoob:/`    |
-| SMB 1.0/CIFS              | `smb:/`     |
+| Server Message Block      | `smb:/`     |
 | USB Gecko - Slot B        | `./`        |
 | Wiikey / Wasp Fusion      | `dvd:/`     |
 | WODE Jukebox              | `wode:/`    |
