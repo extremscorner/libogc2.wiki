@@ -16,7 +16,7 @@
 * devkitppc-gcc
 * devkitppc-licenses
 * devkitppc-mn10200-binutils
-* devkitppc-newlib
+* devkitppc-newlib-git
 * devkitppc-rules
 * devkitpro-keyring
 * dkp-cmake-common-utils
