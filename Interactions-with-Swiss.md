@@ -114,6 +114,9 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
   Set when optimizing for the RetroTINK-4K's HDMI input.  
   Intended to turn off horizontal and vertical scaling.
 
+* `W5500_SPEED_MHZ`  
+  W5500 speed setting from Swiss. Used internally by the W5500 device driver.
+
 * `WIILOAD`  
   Address of the wiiload client. Can be either `TCP:aaa.bbb.ccc.ddd` for TCP/IP, or `USBGECKO` for USB Gecko.  
   This can be used to call back to the PC host for additional services.
