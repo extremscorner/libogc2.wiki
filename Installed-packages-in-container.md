@@ -103,12 +103,15 @@
 * ppc-libmad
 * ppc-libmikmod
 * ppc-libmodplug
+* ppc-libmp3lame
 * ppc-libogg
 * ppc-libopenmpt
 * ppc-libopus
 * ppc-libpng-apng
 * ppc-libpsoarchive
+* ppc-libsndfile
 * ppc-libsodium
+* ppc-libspeex
 * ppc-libspng
 * ppc-libtheora
 * ppc-libtiff
@@ -128,6 +131,7 @@
 * ppc-opusfile
 * ppc-pkg-config
 * ppc-sh4zam
+* ppc-speexdsp
 * ppc-tinyxml2
 * ppc-yaml_cpp
 * ppc-zlib-ng
