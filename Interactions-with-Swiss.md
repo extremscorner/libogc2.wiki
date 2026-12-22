@@ -79,6 +79,9 @@ As of Swiss v0.6r1867, Swiss can pass environment variables onto libogc2 applica
 * `LANG`  
   Extended system languages that cannot be represented by `SYS_GetLanguage()`.
 
+* `MIX_SOUND_MODE`  
+  Extended system sound modes that cannot be represented by `SYS_GetSoundMode()`. Can be either `MONO`, `STEREO`, `SURROUND`, `DPL2` or `DTS`.
+
 * `OLDPWD`  
   Previous working directory in Swiss.
 
